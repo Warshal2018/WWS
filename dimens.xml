@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- أحجام الهوامش -->
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+    
+    <!-- أحجام النصوص -->
+    <dimen name="player_text_size">18sp</dimen>
+    <dimen name="button_text_size">36sp</dimen>
+    <dimen name="reset_button_text_size">16sp</dimen>
+    
+    <!-- أبعاد أخرى -->
+    <dimen name="button_margin">6dp</dimen>
+    <dimen name="button_padding">12dp</dimen>
+    <dimen name="grid_padding">8dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+</resources>
